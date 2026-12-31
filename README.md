@@ -25,6 +25,7 @@ I am a full-stack software engineer and AI Agent developer, building reliable we
 
 - **Full-stack development** — Web applications, SaaS, dashboards, and API integrations
 - **Backend engineering** — Business logic, service architecture, databases, and performance
+- **Frontend engineering** — Frontend architecture, micro-frontends, component systems, and build tooling
 - **AI Agent development** — LLM applications, tool integration, retrieval, and workflow automation
 - **Engineering** — Reusable architecture, readable code, testing, and deployment
 
