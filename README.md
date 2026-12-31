@@ -4,7 +4,9 @@
 
 ### Full-Stack Engineer · AI Agent Developer
 
-**全栈开发 · 系统架构 · AI Agent · 工程自动化**
+**Full-stack development · System architecture · AI agents · Engineering automation**
+
+[English](https://github.com/lynn-kaven/lynn-kaven/blob/main/README.md) · [简体中文](https://github.com/lynn-kaven/lynn-kaven/blob/main/README.zh-CN.md) · [繁體中文](https://github.com/lynn-kaven/lynn-kaven/blob/main/README.zh-TW.md) · [日本語](https://github.com/lynn-kaven/lynn-kaven/blob/main/README.ja.md)
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square)
@@ -17,11 +19,9 @@
 
 ---
 
-## 🧑‍💻 About me · 关于我
+## 🧑‍💻 About me
 
 I am a full-stack software engineer and AI Agent developer, building reliable web applications, backend services, and business systems, with experience in frontend architecture and micro-frontends.
-
-我是全栈软件工程师，专注于业务系统、服务端架构与 AI Agent 开发，具备前端架构及微前端经验，关注软件的可维护性、可扩展性与实际交付价值。
 
 - **Full-stack development** — Web applications, SaaS, dashboards, and API integrations
 - **Backend engineering** — Business logic, service architecture, databases, and performance
@@ -29,7 +29,7 @@ I am a full-stack software engineer and AI Agent developer, building reliable we
 - **AI Agent development** — LLM applications, tool integration, retrieval, and workflow automation
 - **Engineering** — Reusable architecture, readable code, testing, and deployment
 
-## 🛠️ Tech Stack · 技术栈
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -42,7 +42,7 @@ I am a full-stack software engineer and AI Agent developer, building reliable we
 
 </div>
 
-### Languages & framework ecosystems · 语言与框架
+### Languages & framework ecosystems
 
 | Language / Ecosystem | Frameworks & libraries |
 | :-- | :-- |
@@ -54,7 +54,7 @@ I am a full-stack software engineer and AI Agent developer, building reliable we
 | **Frontend architecture** | Micro-frontends · Micro-apps · Modular architecture · Shared components |
 | **Frontend engineering** | ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Pinia](https://img.shields.io/badge/Pinia-E3A008?style=flat-square) ![Vue Router](https://img.shields.io/badge/Vue%20Router-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Element Plus](https://img.shields.io/badge/Element%20Plus-409EFF?style=flat-square&logo=element&logoColor=white) ![Ant Design](https://img.shields.io/badge/Ant%20Design-1677FF?style=flat-square&logo=antdesign&logoColor=white) ![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=flat-square&logo=apacheecharts&logoColor=white) |
 
-### Data, architecture & infrastructure · 数据与工程
+### Data, architecture & infrastructure
 
 | Area | Technologies |
 | :-- | :-- |
@@ -72,7 +72,7 @@ AI agents that connect models with real tools, data, and business workflows.
 | Agent frameworks | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![AutoGen](https://img.shields.io/badge/AutoGen-3575B9?style=flat-square) |
 | Integration & retrieval | ![MCP](https://img.shields.io/badge/MCP-333333?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-486A8A?style=flat-square) |
 
-## 🎯 Focus areas · 技术方向
+## 🎯 Focus areas
 
 - Full-stack products and internal business platforms
 - Scalable backend APIs and service architecture
