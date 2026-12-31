@@ -49,7 +49,7 @@ I am a frontend architect and full-stack software engineer specializing in scala
 | **Java** | Spring Boot · Spring MVC · Spring Cloud · Spring Security · MyBatis / MyBatis-Plus · Hibernate · Quarkus |
 | **Go** | Gin · Echo · Fiber · GoFrame · go-zero |
 | **Python** | FastAPI · Django · Flask |
-| **TypeScript / JavaScript** | Vue 3 · Nuxt · React · Next.js · Angular · Svelte / SvelteKit · Node.js · NestJS · Express · Fastify · Koa |
+| **TypeScript / JavaScript** | Vue 3 · Nuxt · React · Next.js · Angular · Node.js · NestJS · Express · Koa |
 | **Frontend architecture** | Micro-frontends · Micro-apps · Modular architecture · Shared components |
 | **Frontend engineering** | Vite · Pinia · Vue Router · Tailwind CSS · Element Plus · Ant Design · ECharts |
 
