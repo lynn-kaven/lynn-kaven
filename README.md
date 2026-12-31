@@ -2,9 +2,9 @@
 
 # Hi, I'm LynnKaven 👋
 
-### Full-Stack Engineer · AI Agent Developer
+### Frontend Architect · Full-Stack Engineer · AI Agent Developer
 
-**全栈开发 · 后端架构 · AI Agent · 工程自动化**
+**前端架构 · 微前端 · 全栈开发 · 后端架构 · AI Agent**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square)
@@ -19,10 +19,11 @@
 
 ## 🧑‍💻 About me · 关于我
 
-I am a full-stack software engineer focused on building reliable web applications, backend services, internal business systems, and AI-powered workflows.
+I am a frontend architect and full-stack software engineer specializing in scalable frontend architecture, micro-frontends and modular applications, reliable backend services, and AI-powered workflows.
 
-我专注于全栈应用、服务端架构、业务系统与 AI Agent 开发，关注可维护性、可扩展性、安全性和实际交付价值。
+我是前端架构师与全栈软件工程师，专注于大型前端应用架构、微前端与微应用拆分、前端工程化、全栈业务系统和 AI Agent 开发，关注可维护性、可扩展性、安全性和实际交付价值。
 
+- **Frontend architecture** — Micro-frontends, modular micro-apps, shared component systems, independent delivery, and frontend engineering
 - **Full-stack development** — Web applications, SaaS, dashboards, and API integrations
 - **Backend engineering** — Business logic, service architecture, databases, and performance
 - **AI Agent development** — LLM applications, tool integration, retrieval, and workflow automation
@@ -49,6 +50,7 @@ I am a full-stack software engineer focused on building reliable web application
 | **Go** | Gin · Echo · Fiber · GoFrame · go-zero |
 | **Python** | FastAPI · Django · Flask |
 | **TypeScript / JavaScript** | Vue 3 · Nuxt · React · Next.js · Angular · Svelte / SvelteKit · Node.js · NestJS · Express · Fastify · Koa |
+| **Frontend architecture** | Micro-frontends · Micro-apps · Modular architecture · Shared components |
 | **Frontend engineering** | Vite · Pinia · Vue Router · Tailwind CSS · Element Plus · Ant Design · ECharts |
 
 ### Data, architecture & infrastructure · 数据与工程
@@ -71,6 +73,7 @@ AI agents that connect models with real tools, data, and business workflows.
 
 ## 🎯 Focus areas · 技术方向
 
+- Frontend architecture, micro-frontends, and modular micro-applications
 - Full-stack products and internal business platforms
 - Scalable backend APIs and service architecture
 - AI agents, intelligent assistants, and workflow automation
