@@ -46,8 +46,8 @@ I am a full-stack software engineer focused on building reliable web application
 | :-- | :-- |
 | **PHP** | Laravel · Symfony · ThinkPHP · Yii · Slim · Hyperf |
 | **Java** | Spring Boot · Spring MVC · Spring Cloud · Spring Security · MyBatis / MyBatis-Plus · Hibernate · Quarkus |
-| **Go** | Gin · Echo · Fiber · Chi · Kratos · go-zero · GORM |
-| **Python** | FastAPI · Django / DRF · Flask · Litestar · SQLAlchemy · Celery · Pydantic |
+| **Go** | Gin · Beego · GoFrame · Kratos · go-zero |
+| **Python** | FastAPI · Django · Flask |
 | **TypeScript / JavaScript** | Vue 3 · Nuxt · React · Next.js · Angular · Svelte / SvelteKit · Node.js · NestJS · Express · Fastify · Koa |
 | **Frontend engineering** | Vite · Pinia · Vue Router · Tailwind CSS · Element Plus · Ant Design · ECharts |
 
@@ -66,10 +66,8 @@ AI agents that connect models with real tools, data, and business workflows.
 
 | Focus | Frameworks & technologies |
 | :-- | :-- |
-| Agent frameworks | OpenAI Agents SDK · LangChain · LangGraph · Pydantic AI · AutoGen · CrewAI |
-| Model integration | LLM APIs · Structured output · Function / tool calling |
-| Agent workflows | Multi-agent orchestration · MCP · RAG · Knowledge retrieval |
-| Engineering | Context management · Evaluation · Observability · Human-in-the-loop |
+| Agent frameworks | LangChain · LangGraph · AutoGen |
+| Integration & retrieval | MCP · RAG |
 
 ## 🎯 Focus areas · 技术方向
 
