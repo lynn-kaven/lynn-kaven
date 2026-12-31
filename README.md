@@ -44,9 +44,9 @@ I am a full-stack software engineer focused on building reliable web application
 
 | Language / Ecosystem | Frameworks & libraries |
 | :-- | :-- |
-| **PHP** | Laravel · Symfony · ThinkPHP · Yii · Slim · Hyperf |
+| **PHP** | Laravel · ThinkPHP · Yii · Hyperf |
 | **Java** | Spring Boot · Spring MVC · Spring Cloud · Spring Security · MyBatis / MyBatis-Plus · Hibernate · Quarkus |
-| **Go** | Gin · Beego · GoFrame · Kratos · go-zero |
+| **Go** | Gin · Echo · Fiber · GoFrame · go-zero |
 | **Python** | FastAPI · Django · Flask |
 | **TypeScript / JavaScript** | Vue 3 · Nuxt · React · Next.js · Angular · Svelte / SvelteKit · Node.js · NestJS · Express · Fastify · Koa |
 | **Frontend engineering** | Vite · Pinia · Vue Router · Tailwind CSS · Element Plus · Ant Design · ECharts |
